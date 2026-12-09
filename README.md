@@ -22,4 +22,4 @@ Explore my repositories for projects in software engineering, AI, and cybersecur
 
 ### 🤝 Connect With Me
 - GitHub: https://github.com/nitharshanv
-- LinkedIn: Add your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/nitharshan-v/
