@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Nitharshan V 👋
 
-<!--
-**nitharshanv/nitharshanv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Java | Spring Boot | Angular
 
-Here are some ideas to get you started:
+I'm a Software Engineer with 2 years of experience building enterprise applications in the banking domain.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Backend:** Java, Spring Boot, Microservices, REST APIs
+- **Frontend:** Angular, TypeScript, JavaScript
+- **Database:** Oracle SQL
+- **Security:** Spring Security, JWT
+- **Tools:** Git, Linux, Docker
+
+### 🚀 Currently Learning
+- System Design
+- Advanced Spring Boot
+- Cloud-native application development
+
+### 📌 Featured Projects
+Explore my repositories for projects in software engineering, AI, and cybersecurity.
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/nitharshanv
+- LinkedIn: Add your LinkedIn URL
